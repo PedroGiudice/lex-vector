@@ -5,8 +5,8 @@ import json
 from typing import Dict, Any, Set, List, Tuple
 
 # In a real scenario, you would ensure these libraries are installed:
-# pip install docxtpl jinja2
-from docxtpl import DocxTemplate
+# pip install docform jinja2
+from docform import DocxTemplate
 from jinja2 import Environment, DebugUndefined
 
 # -----------------------------------------------------------------------------

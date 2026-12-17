@@ -11,7 +11,7 @@ from typing import Any, Dict, List, Optional
 
 import jinja2
 from jinja2 import DebugUndefined
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from rich.console import Console
 from rich.table import Table
 
